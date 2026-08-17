@@ -45,3 +45,27 @@ Ecommerce-Sales-Analytics/
 ├── Ecommerce_Sales_Analytics.pbix
 │
 └── README.md
+
+## 📊 Power BI Dashboard
+
+The project includes an interactive Power BI dashboard designed to analyze
+e-commerce sales, customer behavior, product performance, and order trends.
+
+### Key Insights
+
+- Total sales and total orders
+- Customer segmentation and spending behavior
+- Product category performance
+- Payment method analysis
+- Delivery status analysis
+- Customer and seller state analysis
+- Review score distribution
+- Monthly sales trends
+
+### Dashboard Preview
+
+#### Dashboard Overview
+![Dashboard Overview](Screenshots/dashboard_overview.png)
+
+#### Detailed Analysis
+![Detailed Analysis](Screenshots/detailed_analysis.png)
