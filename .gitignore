@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Power BI temporary/recovery files
+*.tmp
+*.pbi
+*.pbip
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large raw datasets
+data/raw/
